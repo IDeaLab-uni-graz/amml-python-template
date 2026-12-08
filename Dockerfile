@@ -5,7 +5,7 @@ ARG version="full"
 # Pinned base image (published by the base image CI for all variants).
 # Bump with `.container/image.sh bump-base [<tag>] [--repo <repo>]`; changing it triggers an image rebuild.
 ARG base_repo="devidealab/amml-python-base"
-ARG base_tag="main-5361d36"
+ARG base_tag="main-6b0b59e"
 
 FROM ${base_repo}-${hardware}:${base_tag} AS base-full
 FROM ${base_repo}-${hardware}-slim:${base_tag} AS base-slim
